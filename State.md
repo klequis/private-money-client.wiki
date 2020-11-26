@@ -19,6 +19,7 @@ const state = {
     ruleEdit: {
       _id: string, // mongodb _id
       isDirty: boolean,
+      isTmpRule: boolean,
       criteria: [
         {
           _id: string, // mongodb _id,
