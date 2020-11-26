@@ -30,12 +30,14 @@ const state = {
         }
       ],
       actions: [
+        // called 'renameAction'
         {
           _id: string, // mongodb _id,
           actionsType: 'replaceAll',
           field: "description",
           replaceWithValue: string || number,
         },
+        // called 'categorizeAction'
         {
           _id: string, // mongodb _id,
           actionType: 'categorize',
