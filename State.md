@@ -21,23 +21,23 @@ cosnt state = {
       isDirty: boolean,
       criteria: [
         {
-          _id: string // mongodb _id,
+          _id: string, // mongodb _id,
           field: string,
           operation: string,
-          value: string || number
+          value: string || number,
           action: boolean
         }
       ],
       actions: [
         {
-          _id: string // mongodb _id,
+          _id: string, // mongodb _id,
           actionsType: 'replaceAll',
           field: "description",
           replaceWithValue: string || number,
         },
         {
-          _id: string // mongodb _id,
-          actionType: "categorize",
+          _id: string, // mongodb _id,
+          actionType: 'categorize',
           category1: string,
           category2: string
         }
@@ -56,7 +56,7 @@ cosnt state = {
       },
       categorizeRadio: {
         value: 'both' || 'categorized' || 'uncategorized',
-        disabled: boolean,
+        disabled: boolean
       }
     },
     filters: {
