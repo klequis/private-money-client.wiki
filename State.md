@@ -15,7 +15,7 @@ cosnt state = {
     rulesFetchStatus: string,
     ruleCreateStatus: string,
     ruleUpdateStatus: string,
-    error: string // fetch error message
+    error: string, // fetch error message
     ruleEdit: {
       _id: string, // mongodb _id
       isDirty: boolean,
