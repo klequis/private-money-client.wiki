@@ -2,7 +2,7 @@ Shape of Redux State
 
 
 ```js
-cosnt state = {
+const state = {
   transactions: {
     activeTransactionId: string, // mongodb _id
     criteriaResult: array, // of transaction objects
