@@ -1,4 +1,10 @@
-## Paths to Parts of State
+## Paths to Redux State
+- Paths for a slice and parts of slices are defined in the related selector
+- React components must get state values via selectors and set values via slice actions
+- Slice actions use paths imported from selectors to set state values for both mutative and non-mutative state changes
+
+
+## Paths are in Selectors
 The paths to values in state are stored in the selector of each state slice as an array of appWords from `appWords.js`.
 
 For example: the path to `rules.ruleEdit.actions` is in `ruleSelectors.js` as
