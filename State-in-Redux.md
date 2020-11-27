@@ -1,4 +1,19 @@
-Shape of Redux State
+## Paths to Parts of State
+The paths to values in state are stored in the selector of each state slice as an array of appWords from `appWords.js`.
+
+For example: the path to `rules.ruleEdit.actions` is in `ruleSelectors.js` as
+```js
+export const rulePaths = {
+  ...
+  ruleEditActions: [wdRules, wdRuleEdit, wdActions],
+  ...
+}
+
+```
+
+
+
+## Shape of Redux State
 
 
 ```js
