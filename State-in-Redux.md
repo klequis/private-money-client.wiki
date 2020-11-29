@@ -17,7 +17,7 @@ A word can represent a property name in state or a value frequently used with th
 const rulesCreateStatus = getStateValue(txRules, pathRulesCreateStatus, state)
 ```
 
-> Actions must pass current(state)
+> Actions must pass `current(state)`
 
 ## Selectors
 - Selectors use `getStateValue()` to retrieve parts of state
