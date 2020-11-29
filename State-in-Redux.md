@@ -23,69 +23,59 @@ export const rulePaths = {
 
 
 ```js
-const state = {
-  transactions: {
-    activeTransactionId: string, // mongodb _id
-    error: any, // fetch error message
-    items: array, // of all transactions
-    transactionsFetchStatus: string
+state = {
+  tx: {
+    activeId: string,
+    items: array,
+    fetch: {
+      status: string,
+      error: '?'
+    }
   },
   rules: {
-    items: array, // of rule objects
-    rulesFetchStatus: string,
-    ruleCreateStatus: string,
-    ruleUpdateStatus: string,
-    error: string, // fetch error message
+    items: array,
+    create: {
+      status: string,
+      error: '?'
+    },
+    fetch: {
+      status: string,
+      error: '?'
+    },
+    update: {
+      status: string,
+      error: '?'
+    },
     ruleEdit: {
-      _id: string, // mongodb _id
+      _id: string,
       isDirty: boolean,
       isTmpRule: boolean,
-      criteria: [
-        {
-          _id: string, // mongodb _id,
-          field: string,
-          operation: string,
-          value: string || number,
-          action: boolean
-        }
-      ],
-      actions: [
-        // called 'renameAction'
-        {
-          _id: string, // mongodb _id,
-          actionsType: 'replaceAll',
-          field: "description",
-          replaceWithValue: string || number,
-        },
-        // called 'categorizeAction'
-        {
-          _id: string, // mongodb _id,
-          actionType: 'categorize',
-          category1: string,
-          category2: string
-        }
-      ]
+      criteria: array,
+      actions: array,
+      renameActions ? 
+      categorizeAction ?
     }
   },
   criteriaResults: {
-    items: array, // of transaction objects
-    criteriaResultsFetchStatus: string,
-    error: string // fetch error message
-  },
-  transactionsUi: {
-    ruleRadio: {
-      value: 'all' || 'hasRule' || 'doesNotHaveRule'
+    items: array,
+    fetch: {
+      status: string,
+      error: '?'
     },
-    categorizeRadio: {
-      value: 'both' || 'categorized' || 'uncategorized',
-      disabled: boolean
+  },
+  txTbl: {
+    radioHasRule: {
+      value
+    },
+    radioCategorized: {
+      value,
+      disabled,
     }
     filters: {
-      acctId: string,
-      amount: number,
+      acctId: string
       category1: string,
       category2: string,
-      date: string, // a string date,
+      date: string,
       description: string,
       type: string
     }
