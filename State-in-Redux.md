@@ -1,22 +1,28 @@
-## Paths to Redux State
-- Paths for a slice and parts of slices are defined in the related selector
-- React components must get state values via selectors and set values via slice actions
-- Slice actions use paths imported from selectors to set state values for both mutative and non-mutative state changes
+## Words & Paths
+The file `src/appWords.js` contains words that correspond to property names in state & paths that descript the path to values in state. Words are prefixed with `wd` and paths are prefixed with `path`.
 
+## Words
+A word can represent a property name in state or a value frequently used with the application.
+- `const wdAcctId =	'acctId'` is used anywhere the string `acctId` is needed. It can be a property name in state or used for the name of a checkBox.
 
-## Paths are in Selectors
-The paths to values in state are stored in the selector of each state slice as an array of appWords from `appWords.js`.
-
-For example: the path to `rules.ruleEdit.actions` is in `ruleSelectors.js` as
+## Paths
+- Paths are in `src/appWords.js` and are named with the pattern `path[DescriptiveName]` where *DescriptiveName* is descriptive of the path. For example: `pathRulesCreateStatus` is the path for state.rules.create.status.
+- Paths are arrays of words from `src/appWords.js`. For example: `const pathRulesCreateStatus = [wdRules, wdCreate, wdStatus]`
+- State values are retrieved using `getStateValue()` from `src/features/selectors/helpers.js`. `getStateValue()`'s signiture is `getStateValue(root, path, state)` where
+  - `root` is 
 ```js
-export const rulePaths = {
-  ...
-  ruleEditActions: [wdRules, wdRuleEdit, wdActions],
-  ...
-}
-
+const rulesCreateStatus = getStateValue(txRules, pathRulesCreateStatus, state)
 ```
 
+## Selectors
+- Selectors use `getStateValue()` to retrieve parts of state
+
+## Actions
+- Actions use selectors to get state values
+- TBD: Actions use `setStateValue()` to set values in state
+
+## React Components & Everything Else
+Use selectors to get state values and actions to set state values
 
 
 ## Shape of Redux State
