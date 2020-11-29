@@ -73,15 +73,13 @@ const state = {
     error: string // fetch error message
   },
   transactionsUi: {
-    options: {
-      ruleRadio: {
-        value: 'all' || 'hasRule' || 'doesNotHaveRule'
-      },
-      categorizeRadio: {
-        value: 'both' || 'categorized' || 'uncategorized',
-        disabled: boolean
-      }
+    ruleRadio: {
+      value: 'all' || 'hasRule' || 'doesNotHaveRule'
     },
+    categorizeRadio: {
+      value: 'both' || 'categorized' || 'uncategorized',
+      disabled: boolean
+    }
     filters: {
       acctId: string,
       amount: number,
