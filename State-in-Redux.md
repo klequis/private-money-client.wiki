@@ -9,10 +9,15 @@ A word can represent a property name in state or a value frequently used with th
 - Paths are in `src/appWords.js` and are named with the pattern `path[DescriptiveName]` where *DescriptiveName* is descriptive of the path. For example: `pathRulesCreateStatus` is the path for state.rules.create.status.
 - Paths are arrays of words from `src/appWords.js`. For example: `const pathRulesCreateStatus = [wdRules, wdCreate, wdStatus]`
 - State values are retrieved using `getStateValue()` from `src/features/selectors/helpers.js`. `getStateValue()`'s signiture is `getStateValue(root, path, state)` where
-  - `root` is 
+  - `root` is a word such as `wdRules`
+  - `path` is a path such as `pathRulesCreateStatus`
+  - `state` is the current state as passed from an action or selector
+
 ```js
 const rulesCreateStatus = getStateValue(txRules, pathRulesCreateStatus, state)
 ```
+
+> Actions must pass current(state)
 
 ## Selectors
 - Selectors use `getStateValue()` to retrieve parts of state
