@@ -26,7 +26,6 @@ export const rulePaths = {
 const state = {
   transactions: {
     activeTransactionId: string, // mongodb _id
-    criteriaResult: array, // of transaction objects
     error: any, // fetch error message
     items: array, // of all transactions
     transactionsFetchStatus: string
