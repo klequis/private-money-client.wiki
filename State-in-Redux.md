@@ -77,7 +77,7 @@ state = {
   },
   txTbl: {
     filters: {
-      acctId: string
+      acctId: string,
       category1: string,
       category2: string,
       date: string,
