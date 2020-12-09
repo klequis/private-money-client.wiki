@@ -35,52 +35,45 @@ Use selectors to get state values and actions to set state values
 
 ```js
 state = {
+  criteriaResults: {
+    fetch: {
+      error: '?'
+      status: string,
+    },
+    items: array,
+  },
+  rules: {
+    create: {
+      error: '?'
+      status: string,
+    },
+    fetch: {
+      error: '?'
+      status: string,
+    },
+    items: array,
+    ruleEdit: {
+      _id: string,
+      actions: array,
+      criteria: array,
+      hasActionTypeOmit: false,
+      isDirty: boolean,
+      isTmpRule: boolean,
+    },
+    update: {
+      error: '?',
+      status: string,
+    }
+  },
   tx: {
     activeId: string,
     items: array,
     fetch: {
-      status: string,
       error: '?'
+      status: string,
     }
-  },
-  rules: {
-    items: array,
-    create: {
-      status: string,
-      error: '?'
-    },
-    fetch: {
-      status: string,
-      error: '?'
-    },
-    update: {
-      status: string,
-      error: '?'
-    },
-    ruleEdit: {
-      _id: string,
-      isDirty: boolean,
-      isTmpRule: boolean,
-      hasActionTypeOmit: false,
-      criteria: array,
-      actions: array,
-    }
-  },
-  criteriaResults: {
-    items: array,
-    fetch: {
-      status: string,
-      error: '?'
-    },
   },
   txTbl: {
-    radioHasRule: {
-      value
-    },
-    radioCategorized: {
-      value,
-      disabled,
-    }
     filters: {
       acctId: string
       category1: string,
@@ -89,6 +82,13 @@ state = {
       description: string,
       type: string
     }
+    radioCategorized: {
+      disabled,
+      value,
+    }
+    radioHasRule: {
+      value
+    },
   }
 }
 ```
