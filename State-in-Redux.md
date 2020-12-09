@@ -69,11 +69,11 @@ state = {
   },
   tx: {
     activeId: string,
-    items: array,
     fetch: {
       error: '?',
       status: string,
-    }
+    },
+    items: array
   },
   txTbl: {
     filters: {
