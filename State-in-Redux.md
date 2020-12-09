@@ -58,7 +58,7 @@ state = {
       _id: string,
       actions: array,
       criteria: array,
-      hasActionTypeOmit: false,
+      hasActionTypeOmit: boolean,
       isDirty: boolean,
       isTmpRule: boolean,
     },
