@@ -39,18 +39,18 @@ Use selectors to get state values and actions to set state values
 state = {
   criteriaResults: {
     fetch: {
-      error: '?'
+      error: '?',
       status: string,
     },
     items: array,
   },
   rules: {
     create: {
-      error: '?'
+      error: '?',
       status: string,
     },
     fetch: {
-      error: '?'
+      error: '?',
       status: string,
     },
     items: array,
@@ -71,7 +71,7 @@ state = {
     activeId: string,
     items: array,
     fetch: {
-      error: '?'
+      error: '?',
       status: string,
     }
   },
