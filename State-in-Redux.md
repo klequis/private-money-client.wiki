@@ -81,11 +81,11 @@ state = {
       date: string,
       description: string,
       type: string
-    }
+    },
     radioCategorized: {
       disabled,
       value,
-    }
+    },
     radioHasRule: {
       value
     },
