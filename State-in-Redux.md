@@ -61,10 +61,9 @@ state = {
       _id: string,
       isDirty: boolean,
       isTmpRule: boolean,
+      hasActionTypeOmit: false,
       criteria: array,
       actions: array,
-      renameActions ? 
-      categorizeAction ?
     }
   },
   criteriaResults: {
