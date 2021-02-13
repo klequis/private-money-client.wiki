@@ -137,6 +137,11 @@ When import completes a page will be displayed to the user with the following fo
 
 ---
 
+### Tax Deductible Expense Flagging
+
+**New:** A checkbox to mark/flag tax deductible expenses
+---
+
 ### Account creation & Column Mapping
 
 **Current:** Accounts and column maps must be typed into MongoDB.
